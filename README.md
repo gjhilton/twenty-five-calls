@@ -13,7 +13,9 @@ ppppbpppbppppbpppbppppbppppbbs
 bpbbpbbppppbbpbbppbbpbbppbbpbs
 ```
 
-Everything is in `index.html`: the composition, the drawing and the bells, which are synthesised in the browser. The page checks the 720 for itself each time it loads.
+`search.py` is the search that found it.
+
+Everything you hear and see is in `index.html`: the composition, the drawing and the bells, which are synthesised in the browser. The page checks the 720 for itself each time it loads.
 
 ## How it came about
 
